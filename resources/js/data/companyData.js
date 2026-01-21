@@ -1,0 +1,726 @@
+export const COMPANY_INFO = {
+    name: "Summit Builders & Construction",
+    tagline: "Building Tomorrow's Landmarks Today",
+    founded: 2008,
+    license: "CA-LICENSE-456789",
+    email: "info@summitbuilders.com",
+    phone: "+1 (555) 123-4567",
+    businessHours: "Mon-Fri: 8:00 AM - 6:00 PM, Sat: 9:00 AM - 2:00 PM",
+    mainOffice: {
+        address: "2850 Industrial Parkway",
+        city: "San Francisco",
+        state: "CA",
+        zip: "94124",
+    },
+    branches: [
+        {
+            city: "Los Angeles",
+            address: "1245 Commerce Drive, Los Angeles, CA 90021",
+            phone: "+1 (555) 234-5678",
+        },
+        {
+            city: "San Diego",
+            address: "789 Harbor View Blvd, San Diego, CA 92101",
+            phone: "+1 (555) 345-6789",
+        },
+    ],
+    stats: {
+        yearsExperience: 16,
+        projectsCompleted: 450,
+        clientSatisfaction: 98,
+        teamMembers: 85,
+    },
+    social: {
+        linkedin: "https://linkedin.com/company/summitbuilders",
+        twitter: "https://twitter.com/summitbuilders",
+        facebook: "https://facebook.com/summitbuilders",
+        instagram: "https://instagram.com/summitbuilders",
+    },
+    about: {
+        mission:
+            "To deliver exceptional construction and engineering solutions that exceed our clients' expectations while maintaining the highest standards of safety, quality, and sustainability.",
+        vision: "To be the most trusted and innovative construction partner, shaping skylines and communities across the nation.",
+        values: [
+            "Safety First - Every project, every time",
+            "Quality Craftsmanship - Excellence in execution",
+            "Integrity - Honest and transparent relationships",
+            "Innovation - Embracing modern building technologies",
+            "Sustainability - Building for future generations",
+        ],
+        description:
+            "Founded in 2008, Summit Builders & Construction has grown from a small family-owned business to one of California's most respected construction firms. With over 16 years of experience and 450+ completed projects, we specialize in commercial construction, residential development, and sustainable building practices. Our team of 85+ dedicated professionals brings expertise, innovation, and unwavering commitment to every project we undertake.",
+    },
+};
+
+export const SERVICES = [
+    {
+        id: 1,
+        name: "Commercial Construction",
+        slug: "commercial-construction",
+        description:
+            "From office buildings to retail spaces, we deliver commercial projects that meet the unique needs of modern businesses.",
+        icon: "business",
+        features: [
+            "Office Buildings & Corporate Campuses",
+            "Retail Centers & Shopping Malls",
+            "Warehouses & Industrial Facilities",
+            "Tenant Improvements",
+            "Ground-up Construction",
+        ],
+    },
+    {
+        id: 2,
+        name: "Residential Development",
+        slug: "residential-development",
+        description:
+            "Creating exceptional living spaces from luxury homes to multi-family communities with attention to detail and quality.",
+        icon: "home",
+        features: [
+            "Custom Luxury Homes",
+            "Multi-Family Complexes",
+            "Townhomes & Condominiums",
+            "Senior Living Facilities",
+            "Community Development",
+        ],
+    },
+    {
+        id: 3,
+        name: "Renovation & Remodeling",
+        slug: "renovation-remodeling",
+        description:
+            "Transforming existing structures into modern, functional spaces while preserving character and adding value.",
+        icon: "construction",
+        features: [
+            "Interior Renovations",
+            "Building Facade Updates",
+            "Historic Restoration",
+            "Space Reconfiguration",
+            "Accessibility Upgrades",
+        ],
+    },
+    {
+        id: 4,
+        name: "Project Management",
+        slug: "project-management",
+        description:
+            "Comprehensive oversight ensuring projects are delivered on time, within budget, and to the highest quality standards.",
+        icon: "assignment",
+        features: [
+            "Scheduling & Timeline Management",
+            "Budget Control & Cost Estimation",
+            "Quality Assurance",
+            "Risk Management",
+            "Stakeholder Communication",
+        ],
+    },
+    {
+        id: 5,
+        name: "Design-Build Services",
+        slug: "design-build",
+        description:
+            "Streamlined approach combining design and construction for seamless project delivery and single-point accountability.",
+        icon: "architecture",
+        features: [
+            "Conceptual Design",
+            "3D Visualization & BIM",
+            "Value Engineering",
+            "Integrated Project Delivery",
+            "Collaborative Design Process",
+        ],
+    },
+    {
+        id: 6,
+        name: "Green Building & Sustainability",
+        slug: "green-building",
+        description:
+            "Environmentally responsible construction using sustainable materials and energy-efficient building practices.",
+        icon: "eco",
+        features: [
+            "LEED Certified Construction",
+            "Solar Integration",
+            "Energy-Efficient Systems",
+            "Sustainable Material Selection",
+            "Water Conservation Solutions",
+        ],
+    },
+];
+
+export const PROJECTS = [
+    {
+        id: 1,
+        name: "Pacific Tech Center",
+        type: "Commercial",
+        location: "San Francisco, CA",
+        completionDate: "2024",
+        duration: "18 months",
+        size: "250,000 sq ft",
+        budget: "$45M",
+        description:
+            "State-of-the-art technology campus featuring modern office spaces, collaborative work areas, and sustainable design elements. LEED Gold certified.",
+        client: "Pacific Technology Corp",
+        services: ["Commercial Construction", "Design-Build", "Green Building"],
+        highlights: [
+            "LEED Gold Certification",
+            "Smart Building Technology",
+            "Rooftop Solar Array (500kW)",
+            "Rainwater Harvesting System",
+        ],
+        imageKey: "project1",
+    },
+    {
+        id: 2,
+        name: "Harborview Luxury Residences",
+        type: "Residential",
+        location: "San Diego, CA",
+        completionDate: "2023",
+        duration: "24 months",
+        size: "180 units, 320,000 sq ft",
+        budget: "$68M",
+        description:
+            "Upscale waterfront residential complex with panoramic ocean views, premium amenities, and contemporary design.",
+        client: "Coastal Living Developments",
+        services: ["Residential Development", "Project Management"],
+        highlights: [
+            "180 Luxury Condominiums",
+            "Resort-Style Amenities",
+            "Infinity Pool & Fitness Center",
+            "Concierge Services",
+        ],
+        imageKey: "project2",
+    },
+    {
+        id: 3,
+        name: "Downtown Retail Plaza",
+        type: "Commercial",
+        location: "Los Angeles, CA",
+        completionDate: "2024",
+        duration: "15 months",
+        size: "85,000 sq ft",
+        budget: "$28M",
+        description:
+            "Modern mixed-use retail center in the heart of downtown, featuring flagship stores, dining options, and public spaces.",
+        client: "Metro Retail Group",
+        services: ["Commercial Construction", "Renovation"],
+        highlights: [
+            "30+ Retail Spaces",
+            "Modern Glass Facade",
+            "Pedestrian-Friendly Plaza",
+            "Underground Parking (200 spaces)",
+        ],
+        imageKey: "project3",
+    },
+    {
+        id: 4,
+        name: "Riverside Industrial Park",
+        type: "Industrial",
+        location: "Sacramento, CA",
+        completionDate: "2023",
+        duration: "12 months",
+        size: "400,000 sq ft",
+        budget: "$32M",
+        description:
+            "Large-scale warehouse and distribution facility with advanced logistics capabilities and sustainable features.",
+        client: "Global Logistics Solutions",
+        services: ["Commercial Construction", "Project Management"],
+        highlights: [
+            "Clear Span Warehouse Design",
+            "40' Clear Height",
+            "LED Lighting Throughout",
+            "EV Charging Stations",
+        ],
+        imageKey: "project4",
+    },
+    {
+        id: 5,
+        name: "Oakwood Senior Living",
+        type: "Residential",
+        location: "San Jose, CA",
+        completionDate: "2022",
+        duration: "20 months",
+        size: "120 units, 150,000 sq ft",
+        budget: "$42M",
+        description:
+            "Premier senior living community offering independent and assisted living options with comprehensive amenities.",
+        client: "Silver Years Communities",
+        services: ["Residential Development", "Design-Build"],
+        highlights: [
+            "120 Senior Living Units",
+            "Medical Care Facilities",
+            "Dining & Activity Centers",
+            "Landscaped Gardens & Walking Paths",
+        ],
+        imageKey: "project5",
+    },
+    {
+        id: 6,
+        name: "Heritage Bank Renovation",
+        type: "Renovation",
+        location: "San Francisco, CA",
+        completionDate: "2023",
+        duration: "10 months",
+        size: "45,000 sq ft",
+        budget: "$12M",
+        description:
+            "Complete renovation of historic bank building into modern office space while preserving architectural heritage.",
+        client: "Heritage Properties LLC",
+        services: ["Renovation & Remodeling", "Design-Build"],
+        highlights: [
+            "Historic Facade Preservation",
+            "Modern Interior Fit-Out",
+            "Original Vault Restored",
+            "Energy-Efficient Upgrades",
+        ],
+        imageKey: "project6",
+    },
+    {
+        id: 7,
+        name: "Silicon Valley Corporate HQ",
+        type: "Commercial",
+        location: "Palo Alto, CA",
+        completionDate: "2024",
+        duration: "22 months",
+        size: "300,000 sq ft",
+        budget: "$85M",
+        description:
+            "Cutting-edge corporate headquarters featuring collaborative workspaces, innovation labs, and wellness facilities.",
+        client: "TechForward Inc",
+        services: ["Commercial Construction", "Design-Build", "Green Building"],
+        highlights: [
+            "LEED Platinum Certification",
+            "Net-Zero Energy Building",
+            "Innovation Labs & Maker Spaces",
+            "Employee Wellness Center",
+        ],
+        imageKey: "project7",
+    },
+    {
+        id: 8,
+        name: "Marina Bay Mixed-Use",
+        type: "Mixed-Use",
+        location: "San Diego, CA",
+        completionDate: "2023",
+        duration: "26 months",
+        size: "450,000 sq ft",
+        budget: "$95M",
+        description:
+            "Dynamic mixed-use development combining residential, retail, and office spaces in a waterfront location.",
+        client: "Bayfront Development Partners",
+        services: [
+            "Commercial Construction",
+            "Residential Development",
+            "Project Management",
+        ],
+        highlights: [
+            "200 Residential Units",
+            "50,000 sq ft Retail",
+            "100,000 sq ft Office Space",
+            "Waterfront Promenade",
+        ],
+        imageKey: "project8",
+    },
+];
+
+export const TEAM_MEMBERS = [
+    {
+        id: 1,
+        name: "Michael Chen",
+        position: "Chief Executive Officer",
+        department: "Leadership",
+        bio: "With over 25 years in construction management, Michael leads Summit Builders with a vision for innovation and sustainable growth. He holds a BS in Civil Engineering from Stanford and an MBA from UC Berkeley.",
+        yearsWithCompany: 16,
+        email: "m.chen@summitbuilders.com",
+        specialties: [
+            "Strategic Planning",
+            "Business Development",
+            "Client Relations",
+        ],
+        imageKey: "team1",
+    },
+    {
+        id: 2,
+        name: "Sarah Martinez",
+        position: "Chief Operating Officer",
+        department: "Leadership",
+        bio: "Sarah oversees all operational aspects of the company, ensuring projects are delivered with excellence. She brings 20 years of experience in construction operations and holds a PE license.",
+        yearsWithCompany: 12,
+        email: "s.martinez@summitbuilders.com",
+        specialties: [
+            "Operations Management",
+            "Process Optimization",
+            "Quality Control",
+        ],
+        imageKey: "team2",
+    },
+    {
+        id: 3,
+        name: "David Thompson",
+        position: "Chief Financial Officer",
+        department: "Finance",
+        bio: "David manages the financial strategy and fiscal health of Summit Builders. A CPA with construction industry expertise, he ensures sound financial management across all projects.",
+        yearsWithCompany: 10,
+        email: "d.thompson@summitbuilders.com",
+        specialties: [
+            "Financial Planning",
+            "Risk Management",
+            "Contract Negotiation",
+        ],
+        imageKey: "team3",
+    },
+    {
+        id: 4,
+        name: "Jennifer Park",
+        position: "Chief Engineer",
+        department: "Engineering",
+        bio: "Jennifer leads our engineering team with expertise in structural design and innovative building solutions. She holds a PhD in Structural Engineering and is a registered PE.",
+        yearsWithCompany: 14,
+        email: "j.park@summitbuilders.com",
+        specialties: [
+            "Structural Engineering",
+            "BIM Technology",
+            "Sustainable Design",
+        ],
+        imageKey: "team4",
+    },
+    {
+        id: 5,
+        name: "Robert Jackson",
+        position: "Director of Project Management",
+        department: "Project Management",
+        bio: "Robert oversees our project management office, coordinating multiple large-scale projects simultaneously. His 18 years of PM experience ensures on-time, on-budget delivery.",
+        yearsWithCompany: 9,
+        email: "r.jackson@summitbuilders.com",
+        specialties: [
+            "Project Planning",
+            "Scheduling",
+            "Stakeholder Management",
+        ],
+        imageKey: "team5",
+    },
+    {
+        id: 6,
+        name: "Lisa Anderson",
+        position: "Director of Safety & Compliance",
+        department: "Safety",
+        bio: "Lisa champions our safety-first culture, maintaining our industry-leading safety record. She is OSHA certified and conducts regular training programs for all team members.",
+        yearsWithCompany: 11,
+        email: "l.anderson@summitbuilders.com",
+        specialties: ["OSHA Compliance", "Safety Training", "Risk Assessment"],
+        imageKey: "team6",
+    },
+    {
+        id: 7,
+        name: "Marcus Williams",
+        position: "Director of Sustainable Building",
+        department: "Sustainability",
+        bio: "Marcus drives our green building initiatives and LEED projects. A LEED AP with BD+C specialty, he integrates sustainability into every phase of our projects.",
+        yearsWithCompany: 8,
+        email: "m.williams@summitbuilders.com",
+        specialties: [
+            "LEED Certification",
+            "Green Technologies",
+            "Energy Modeling",
+        ],
+        imageKey: "team7",
+    },
+    {
+        id: 8,
+        name: "Emily Rodriguez",
+        position: "Director of Business Development",
+        department: "Business Development",
+        bio: "Emily builds and maintains relationships with clients and partners, driving new business opportunities. Her strategic approach has contributed to 40% growth in recent years.",
+        yearsWithCompany: 7,
+        email: "e.rodriguez@summitbuilders.com",
+        specialties: [
+            "Client Acquisition",
+            "Market Analysis",
+            "Partnership Development",
+        ],
+        imageKey: "team8",
+    },
+];
+
+export const CERTIFICATIONS = [
+    {
+        id: 1,
+        name: "LEED Certified Builder",
+        issuer: "U.S. Green Building Council",
+        year: "2010",
+        description:
+            "Certified for Leadership in Energy and Environmental Design projects",
+    },
+    {
+        id: 2,
+        name: "OSHA Safety Excellence",
+        issuer: "Occupational Safety and Health Administration",
+        year: "2015",
+        description:
+            "Recognition for outstanding safety performance and zero-incident record",
+    },
+    {
+        id: 3,
+        name: "ISO 9001:2015 Quality Management",
+        issuer: "International Organization for Standardization",
+        year: "2018",
+        description:
+            "Certified quality management system for construction processes",
+    },
+    {
+        id: 4,
+        name: "California Contractors License",
+        issuer: "California Contractors State License Board",
+        license: "CA-LICENSE-456789",
+        year: "2008",
+        description:
+            "Class A General Engineering Contractor & Class B General Building Contractor",
+    },
+    {
+        id: 5,
+        name: "AGC Member",
+        issuer: "Associated General Contractors of America",
+        year: "2009",
+        description:
+            "Member of the nation's leading construction trade association",
+    },
+    {
+        id: 6,
+        name: "Green Building Certification",
+        issuer: "California Green Building Standards Code",
+        year: "2012",
+        description: "Certified for CALGreen Tier 1 & Tier 2 compliance",
+    },
+];
+
+export const TESTIMONIALS = [
+    {
+        id: 1,
+        clientName: "Richard Morrison",
+        clientTitle: "VP of Facilities",
+        company: "Pacific Technology Corp",
+        project: "Pacific Tech Center",
+        rating: 5,
+        text: "Summit Builders delivered our tech campus ahead of schedule and under budget. Their attention to detail and commitment to sustainability exceeded our expectations. The LEED Gold certification was achieved seamlessly.",
+        date: "2024",
+    },
+    {
+        id: 2,
+        clientName: "Amanda Foster",
+        clientTitle: "Development Director",
+        company: "Coastal Living Developments",
+        project: "Harborview Luxury Residences",
+        rating: 5,
+        text: "Working with Summit Builders on our luxury residential project was exceptional. Their professionalism, craftsmanship, and communication throughout the 24-month project were outstanding.",
+        date: "2023",
+    },
+    {
+        id: 3,
+        clientName: "James Patterson",
+        clientTitle: "CEO",
+        company: "Metro Retail Group",
+        project: "Downtown Retail Plaza",
+        rating: 5,
+        text: "The transformation of our downtown retail space was remarkable. Summit Builders navigated complex urban construction challenges with expertise and delivered a stunning modern facility.",
+        date: "2024",
+    },
+    {
+        id: 4,
+        clientName: "Susan Wright",
+        clientTitle: "Operations Manager",
+        company: "Global Logistics Solutions",
+        project: "Riverside Industrial Park",
+        rating: 5,
+        text: "Our warehouse facility was completed on time with superior quality. Summit's project management team kept us informed every step of the way, and the final result exceeded specifications.",
+        date: "2023",
+    },
+    {
+        id: 5,
+        clientName: "Dr. Helen Carter",
+        clientTitle: "Founder",
+        company: "Silver Years Communities",
+        project: "Oakwood Senior Living",
+        rating: 5,
+        text: "Building a senior living facility requires special consideration and care. Summit Builders demonstrated exceptional understanding of our needs and delivered a beautiful, functional community.",
+        date: "2022",
+    },
+    {
+        id: 6,
+        clientName: "Thomas Nguyen",
+        clientTitle: "CEO",
+        company: "TechForward Inc",
+        project: "Silicon Valley Corporate HQ",
+        rating: 5,
+        text: "Our LEED Platinum headquarters is a testament to Summit's expertise in sustainable construction. The innovative design-build approach saved time and created a truly exceptional workplace.",
+        date: "2024",
+    },
+];
+
+export const EQUIPMENT = [
+    {
+        id: 1,
+        name: "Tower Cranes",
+        category: "Heavy Equipment",
+        quantity: 8,
+        description:
+            "State-of-the-art tower cranes for high-rise construction with advanced safety features",
+    },
+    {
+        id: 2,
+        name: "Excavators",
+        category: "Earthmoving",
+        quantity: 15,
+        description:
+            "Modern hydraulic excavators ranging from 20-ton to 80-ton capacity",
+    },
+    {
+        id: 3,
+        name: "Concrete Pump Trucks",
+        category: "Concrete",
+        quantity: 6,
+        description:
+            "High-capacity concrete pumps for efficient concrete placement",
+    },
+    {
+        id: 4,
+        name: "Bulldozers",
+        category: "Earthmoving",
+        quantity: 10,
+        description: "Heavy-duty dozers for site preparation and grading",
+    },
+    {
+        id: 5,
+        name: "BIM Workstations",
+        category: "Technology",
+        quantity: 25,
+        description:
+            "Advanced Building Information Modeling systems for 3D project visualization",
+    },
+    {
+        id: 6,
+        name: "Drone Fleet",
+        category: "Technology",
+        quantity: 12,
+        description:
+            "Professional drones for site surveying and progress documentation",
+    },
+];
+
+export const BLOG_POSTS = [
+    {
+        id: 1,
+        title: "The Future of Sustainable Construction",
+        slug: "future-sustainable-construction",
+        author: "Marcus Williams",
+        date: "2024-01-15",
+        category: "Sustainability",
+        excerpt:
+            "Exploring emerging trends in green building practices and how they're reshaping the construction industry.",
+        readTime: "5 min read",
+    },
+    {
+        id: 2,
+        title: "Building Information Modeling: A Game Changer",
+        slug: "bim-game-changer",
+        author: "Jennifer Park",
+        date: "2024-01-10",
+        category: "Technology",
+        excerpt:
+            "How BIM technology is transforming project planning, reducing costs, and improving construction outcomes.",
+        readTime: "7 min read",
+    },
+    {
+        id: 3,
+        title: "Safety First: Our Zero-Incident Culture",
+        slug: "safety-first-culture",
+        author: "Lisa Anderson",
+        date: "2024-01-05",
+        category: "Safety",
+        excerpt:
+            "Inside Summit Builders' comprehensive safety program that has achieved industry-leading results.",
+        readTime: "6 min read",
+    },
+    {
+        id: 4,
+        title: "Navigating Urban Construction Challenges",
+        slug: "urban-construction-challenges",
+        author: "Robert Jackson",
+        date: "2023-12-20",
+        category: "Project Management",
+        excerpt:
+            "Best practices for managing complex construction projects in densely populated urban environments.",
+        readTime: "8 min read",
+    },
+    {
+        id: 5,
+        title: "The Rise of Modular Construction",
+        slug: "rise-modular-construction",
+        author: "Sarah Martinez",
+        date: "2023-12-15",
+        category: "Innovation",
+        excerpt:
+            "How prefabrication and modular techniques are accelerating project timelines and improving quality.",
+        readTime: "6 min read",
+    },
+    {
+        id: 6,
+        title: "Smart Buildings: IoT in Construction",
+        slug: "smart-buildings-iot",
+        author: "Michael Chen",
+        date: "2023-12-10",
+        category: "Technology",
+        excerpt:
+            "Integrating Internet of Things technology into modern construction for enhanced building performance.",
+        readTime: "7 min read",
+    },
+];
+
+export const CAREER_POSITIONS = [
+    {
+        id: 1,
+        title: "Senior Project Manager",
+        department: "Project Management",
+        location: "San Francisco, CA",
+        type: "Full-time",
+        experience: "8+ years",
+        description:
+            "Lead large-scale commercial construction projects from inception to completion.",
+    },
+    {
+        id: 2,
+        title: "Structural Engineer",
+        department: "Engineering",
+        location: "San Francisco, CA",
+        type: "Full-time",
+        experience: "5+ years",
+        description:
+            "Design and analyze structural systems for commercial and residential projects.",
+    },
+    {
+        id: 3,
+        title: "Safety Coordinator",
+        department: "Safety",
+        location: "Los Angeles, CA",
+        type: "Full-time",
+        experience: "3+ years",
+        description:
+            "Implement and monitor safety protocols across active construction sites.",
+    },
+    {
+        id: 4,
+        title: "BIM Specialist",
+        department: "Technology",
+        location: "San Francisco, CA",
+        type: "Full-time",
+        experience: "4+ years",
+        description:
+            "Develop and manage Building Information Models for complex projects.",
+    },
+    {
+        id: 5,
+        title: "Construction Superintendent",
+        department: "Operations",
+        location: "San Diego, CA",
+        type: "Full-time",
+        experience: "10+ years",
+        description:
+            "Oversee day-to-day construction activities and coordinate subcontractors.",
+    },
+];
